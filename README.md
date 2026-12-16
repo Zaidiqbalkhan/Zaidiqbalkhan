@@ -1,6 +1,6 @@
 # Zaid Iqbal Khan
 
-**Web Developer building websites and booking systems for small businesses.**
+**Web Developer building any type of website and web app — for any business, brand or idea.**
 
 I build fast, modern, mobile-friendly web apps with React and TypeScript — from business websites to complete booking and management systems for salons, clinics and local services.
 
@@ -22,9 +22,9 @@ React · TypeScript · JavaScript · Vite · Tailwind CSS · Python · HTML/CSS 
 
 ## What I can build for you
 
-- Business websites that turn visitors into calls and WhatsApp messages
-- Online booking systems for salons, barbershops and clinics
-- Dashboards and management tools for small businesses
-- Landing pages and online stores
+- Any type of website — business, portfolio, agency, restaurant, clinic, salon, startup or personal brand
+- Online booking systems for salons, barbershops, clinics and any service business
+- Dashboards and management tools for any type of business
+- Landing pages, online stores and custom web apps — whatever the idea, I can build it
 
 📩 Open to freelance projects and internships — reach me on [LinkedIn](https://www.linkedin.com/in/zaid-iqbal-khan/).
